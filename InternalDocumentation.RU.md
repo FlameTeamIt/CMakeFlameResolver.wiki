@@ -17,6 +17,13 @@
 
 # CmakeFlameResolver
 
+Объявленные функции:
+* `flame_resolver_settings()`
+* `flame_header_library()`
+* `flame_compile_library()`
+* `flame_compile_binary()`
+* `flame_resolve_targets()`
+
 # Compilers
 
 # Functions
