@@ -15,6 +15,8 @@
 * `Properties.cmake` — объявление глобальных свойств
 * `Variables.cmake` — внутренние переменные
 
+# CmakeFlameResolver
+
 # Compilers
 
 # Functions
