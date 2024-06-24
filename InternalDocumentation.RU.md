@@ -7,6 +7,23 @@
   * `Compilers/Gcc.cmake` — поддержка GCC
   * `Compilers/Msvc.cmake` — поддержка Microsoft Visual Studio Compiler (cl.exe)
 * `Functions.cmake` — все функции, связанные с работой с формированием списка таргетов и свойствами (proprties)
+  * `Functions/CommonFunctions.cmake`
+  * `Functions/CompileBinaryFunctions.cmake`
+  * `Functions/CompileLibraryFunctions.cmake`
+  * `Functions/HeaderLibraryFunctions.cmake`
+  * `Functions/PrintFunctions.cmake`
+  * `Functions/ResolveFunctions.cmake`
+    * `Functions/ResolveFunctions/ResolveBinaries.cmake`
+    * `Functions/ResolveFunctions/ResolveHeaders.cmake`
+    * `Functions/ResolveFunctions/ResolveObjectLibraries.cmake`
+    * `Functions/ResolveFunctions/ResolveSharedLibraries.cmake`
+    * `Functions/ResolveFunctions/ResolveStaticLibraries.cmake`
+  * `Functions/TargetPropertiesFunctions.cmake`
+    * `Functions/TargetPropertiesFunctions/BinaryTargetProperties.cmake`
+    * `Functions/TargetPropertiesFunctions/HeaderTargetProperties.cmake`
+    * `Functions/TargetPropertiesFunctions/ObjectTargetProperties.cmake`
+    * `Functions/TargetPropertiesFunctions/SharedTargetProperties.cmake`
+    * `Functions/TargetPropertiesFunctions/StaticTargetProperties.cmake`
 * `Generation.cmake` — генерация конфигов
 * `Macros.cmake` — внутренние макросы
 * `Options.cmake` — списки опций
