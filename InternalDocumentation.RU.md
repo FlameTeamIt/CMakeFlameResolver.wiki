@@ -2,10 +2,11 @@
 
 * `CmakeFlameResolver.cmake` — основной файл, в который включаются все остальные модули
 * `Compilers.cmake` — поддержка компиляторов
-  * `Compilers/Common.cmake` — общие моменты, связанные с поддержкой компиляторов
-  * `Compilers/Clang.cmake` — поддержка Clang
-  * `Compilers/Gcc.cmake` — поддержка GCC
-  * `Compilers/Msvc.cmake` — поддержка Microsoft Visual Studio Compiler (cl.exe)
+* `Compilers/`:
+  * `Common.cmake` — общие моменты, связанные с поддержкой компиляторов
+  * `Clang.cmake` — поддержка Clang
+  * `Gcc.cmake` — поддержка GCC
+  * `Msvc.cmake` — поддержка Microsoft Visual Studio Compiler (cl.exe)
 * `Functions.cmake` — все функции, связанные с работой с формированием списка таргетов и свойствами (proprties)
 * `Functions/`:
   * `CommonFunctions.cmake`
